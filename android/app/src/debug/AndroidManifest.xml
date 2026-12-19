@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Development only: the local API and photo storage have no HTTPS. -->
+    <application android:usesCleartextTraffic="true"/>
+</manifest>
